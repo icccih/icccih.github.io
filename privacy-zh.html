@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="zh-Hans"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'sha256-S5AiF2CzkDptFABemmmlqBrcDX3jTjeiCDFPT+j3lsY='; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'sha256-D1JlFXq+E1wzSwF9H0j+KTUiHX6h29MEbWCtZu03VqU='; img-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
-<meta name="description" content="《再挤一只喵》隐私政策。了解游戏如何处理你的存档、分享和客服资料，以及向 chi studio 申请删除数据的方法。">
+<meta name="description" content="《再挤一只喵》隐私政策。了解本机存档、Google Play 游戏服务、AdMob 激励广告、隐私设置和申请删除数据的方法。">
 <title>隐私政策 · 再挤一只喵 · One More Meow · chi studio</title><link rel="stylesheet" href="style.css">
 <link rel="icon" href="captain.png" type="image/png">
 <link rel="alternate" hreflang="en" href="privacy.html">
@@ -19,6 +19,9 @@ article .meta{font-size:14px;margin:0;display:flex;align-items:center;gap:3px 13
 article .intro{margin:20px 0 27px;background:#def5fa;padding:17px 21px;font-size:16px;line-height:1.65}
 article section{scroll-margin-top:20px}
 article p,article li{overflow-wrap:anywhere}
+#ads ul{margin:10px 0 17px;padding-left:1.35em;color:#28435a}
+#ads li+li{margin-top:.35em}
+#ads li::marker{color:var(--sea)}
 article strong{color:var(--ink);font-weight:720}
 article :lang(ja),article :lang(zh-Hans){line-break:strict}
 article:lang(ja) p,article:lang(zh-Hans) p,article:lang(ja) li,article:lang(zh-Hans) li{line-height:1.8}
@@ -67,17 +70,18 @@ article .more a{font-size:15px;font-weight:700}
 <li><a href="#delete">清除本机存档</a></li>
 <li><a href="#device">存档与安全</a></li>
 <li><a href="#sharing">分享战绩</a></li>
-<li><a href="#online">排行榜与国旗</a></li>
+<li><a href="#play">Google Play 游戏服务</a></li>
 <li><a href="#ads">广告与选择</a></li>
+<li><a href="#online">后续联网功能</a></li>
 <li><a href="#children">儿童与监护人</a></li>
 <li><a href="#website">网站与更新</a></li>
 </ol></nav></aside>
 <article>
 <div class="lead">
-<div class="label">再挤一只喵 · Android 1.7.8</div>
+<div class="label">再挤一只喵 · Android 1.7.8 / 1.7.9</div>
 <h1>隐私政策</h1>
 <p class="meta"><span>chi studio · 更新于 2026 年 12 月 31 日</span><span class="package">com.chistudio.onemoremeow</span></p>
-<p class="intro">《再挤一只喵》Android 1.7.8 可离线游玩，无需创建游戏账号。本版未接入广告或统计分析 SDK，不登录 Google Play 游戏服务，也不向我们的服务器上传成绩或对局记录。下文标有“计划中”的功能尚未在本版启用。</p>
+<p class="intro">《再挤一只喵》可以离线游玩，无需创建 chi studio 账号。1.7.9 的 Google Play 测试版在启动时会尝试登录 <a href="#play">Google Play 游戏服务</a>，提交成绩由你决定。其中<strong>版本代码 10711</strong> 提供可选的 <a href="#ads">AdMob 激励广告</a>，10710 没有广告。1.7.8 和 1.7.9 的离线直装版不登录 Google Play 游戏，也不含广告。以上版本均未启用联网对战或 chi studio 自建游戏服务器。另有独立安装的 <strong>Ad Test 测试版</strong>，仅展示 Google 测试广告。</p>
 </div>
 <section id="contact" aria-labelledby="contact-title">
 <div class="request-tag"><strong>隐私与数据删除</strong><nav aria-label="语言"><a hreflang="en" lang="en" href="privacy.html#contact">English</a><a hreflang="ja" lang="ja" href="privacy-ja.html#contact">日本語</a><a hreflang="ko" lang="ko" href="privacy-ko.html#contact">한국어</a></nav></div>
@@ -85,16 +89,17 @@ article .more a{font-size:15px;font-weight:700}
 <p><strong>chi studio</strong> 负责处理《再挤一只喵》的隐私请求。你可以要求删除我们持有的特定资料，无需删除整个 Google 账号，也无需重新安装游戏。</p>
 <div class="mail"><a class="btn" href="mailto:378447187@qq.com?subject=One%20More%20Meow%20%E6%95%B0%E6%8D%AE%E5%88%A0%E9%99%A4%E7%94%B3%E8%AF%B7&amp;body=%E5%B8%8C%E6%9C%9B%E5%88%A0%E9%99%A4%E7%9A%84%E8%B5%84%E6%96%99%EF%BC%9A%0D%0A%0D%0A%E4%BE%BF%E4%BA%8E%E6%9F%A5%E6%89%BE%E7%9A%84%E7%BA%BF%E7%B4%A2%EF%BC%88%E5%A6%82%E5%8E%9F%E9%82%AE%E4%BB%B6%E6%97%A5%E6%9C%9F%EF%BC%89%EF%BC%9A%0D%0A"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m4 6 8 6 8-6"/></svg>发送删除申请</a><a class="address" href="mailto:378447187@qq.com">378447187@qq.com</a></div>
 <ol class="steps">
-<li><strong>选择要删除的资料。</strong> 当前可申请删除你发给客服的邮件、附件以及相关联系记录。手机上的游戏进度请按<a href="#delete">清除本机存档</a>的步骤自行删除。</li>
-<li><strong>发送电子邮件。</strong> 建议用原来联系客户服务的邮箱，写明希望删除的内容及原邮件的大致日期。若将来使用了联网功能，也可注明希望移除的昵称、旗帜、排行榜成绩或相关记录，以及游戏内显示的玩家编号（如有）。</li>
+<li><strong>选择要删除的资料。</strong> 你可以申请删除发给客服的邮件、附件及相关联系记录。另请参阅<a href="#delete">清除本机存档</a>和<a href="#google-delete">删除 Google Play 游戏数据</a>的步骤。</li>
+<li><strong>发送电子邮件。</strong> 建议用原来联系客服的邮箱，写明希望删除的内容及原邮件的大致日期。</li>
 <li><strong>确认申请。</strong> 我们可能会要求提供核验身份所需的最少信息。请勿发送密码、验证码、广告 ID、身份证件或完整登录凭据。</li>
 </ol>
 <p><strong>处理时间和结果。</strong> 收到申请后，我们会告知核验要求和预计完成时间，遵守适用的法定期限，并在处理后回复结果。如有必要保留部分资料，我们会说明具体项目、原因及保留期限或确定期限的依据。</p>
 <p><strong>保留范围。</strong> 我们和邮件服务商使用你的邮箱地址、邮件内容及附件来处理请求。处理完成且不再需要时，我们会删除这些资料。为解决争议、防范欺诈或履行法定义务而确需保留的部分，仅保留至相应事项结束或法定期限届满。你也可通过同一邮箱申请查阅、更正资料或提出隐私问题。</p>
+<p>如需在 Google Play 测试版 10711 或 Ad Test 测试版中管理广告 ID 或修改广告相关选择，请查看<a href="#ads">激励广告和隐私选择</a>。</p>
 </section>
 <section id="delete" aria-labelledby="delete-title">
 <h2 id="delete-title">清除本机存档</h2>
-<p><strong>只清除游戏进度</strong>　打开游戏，依次选择「设置 → 隐私政策 → 清除存档」。1.7.8 没有云端备份，清除后无法从云端恢复。</p>
+<p><strong>只清除游戏进度</strong>　打开游戏，依次选择「设置 → 隐私政策 → 清除存档」。1.7.8 和 1.7.9 都没有云端备份，清除后无法从云端恢复。清除应用数据或卸载游戏不会删除<a href="#google-delete">已提交给 Google 的成绩</a>。</p>
 <p><strong>清除全部本机数据</strong>　在 Android 设置中找到《再挤一只喵》，清除应用存储数据，或卸载游戏。我们无法远程读取或删除你的本机存档。</p>
 <p>本机记录保留到你手动清除或卸载游戏。超过 24 小时的临时成绩图片会在下次启动游戏或准备分享时清理。清除本机数据不会撤回已经分享的内容，也不会删除接收方保存的副本。</p>
 </section>
@@ -106,35 +111,48 @@ article .more a{font-size:15px;font-weight:700}
 <h2 id="sharing-title">分享战绩与救场码</h2>
 <p>只有你选择分享时，Android 才会把成绩图片或文字交给你指定的应用。救场码可能包含题目日期、猫咪、操作和随机玩家标识。拿到救场码的人可以读取其中的游戏信息，请谨慎选择接收人。接收应用按其自身隐私政策处理这些数据。chi studio 不会通过这个功能收到副本。</p>
 </section>
+<section id="play" aria-labelledby="play-title">
+<h2 id="play-title">Google Play 游戏服务与「无尽远航」排行榜</h2>
+<p><strong>自动登录。</strong> 1.7.9 的 Google Play 测试版接入了 Google Play Games Services v2。游戏启动时，Google 会根据设备设置尝试验证你的玩家身份。即使没有打开排行榜，也可能发生认证。登录成功后，Google 可向游戏提供本游戏专用的玩家 ID、显示名称等玩家资料。你可以拒绝登录。未登录或登录失败时，仍能在本机游玩。</p>
+<p><strong>关闭自动登录。</strong> 打开 Android「设置 → Google → 所有服务 → Play 游戏 → 登录账号 → 更改」。如果有单独退出本游戏的选项，可以选择该项，也可以更改默认登录设置。退出所有游戏会同时影响其他游戏。不同设备的菜单名称可能略有差异，详见 <a href="https://support.google.com/googleplay/answer/3129346?hl=zh-Hans">Google 登录和玩家资料设置说明</a>。</p>
+<p><strong>查看和提交成绩。</strong> 你可以只打开 Google 排行榜查看排名。未登录时，查看榜单或发起提交可能会触发登录提示。发起提交时，游戏会核对玩家 ID，显示玩家名和分数供你确认。只有在确认框中选择<strong>提交</strong>，游戏才会把本机「无尽远航」最高分发送给 Google，关联当前登录的玩家。选择取消不会上传本次成绩。Google 负责保存成绩、计算并展示排名。根据玩家资料的可见性设置，其他玩家可能看到你的显示名称、头像、分数和名次。成绩校验和游戏存档都留在本机，游戏不会把存档文件上传到排行榜，chi studio 也不在服务器上保存成绩副本。</p>
+<p><strong>Google 处理的数据。</strong> 即使你没有提交成绩，<a href="https://developer.android.com/games/pgs/data-collection?hl=zh-CN">Play 游戏服务 SDK</a> 也会自动收集分析和诊断数据，用于提升稳定性和改进产品。创建或更新玩家资料时，Google 会收集玩家昵称和头像。为提供服务、分析运行情况和排查问题，设备上的 <a href="https://support.google.com/android/answer/12461859?hl=zh-Hans">Google Play 游戏相关服务</a> 还可能处理账号信息、按设置可被查找到的邮箱地址、IP 地址、所在国家或地区、设备标识符和游戏数据。Google 使用 HTTPS 加密传输 Play 游戏服务数据。</p>
+<p id="google-delete"><strong>删除 Google 保存的本游戏数据。</strong> 登录当时使用的 <a href="https://play.google.com/games/profile">Play 游戏玩家资料</a>，找到《再挤一只喵》（One More Meow），按 <a href="https://support.google.com/googleplay/answer/9130646?hl=zh-Hans">Google 的单款游戏数据删除说明</a>操作。删除范围可能超过一条成绩，请先核对再确认。退出登录不会删除原有记录。Google 按其<a href="https://policies.google.com/privacy?hl=zh-CN">隐私权政策</a>和<a href="https://policies.google.com/technologies/retention?hl=zh-CN">数据保留规则</a>处理数据。发给 chi studio 的申请仅涉及我们保管的资料。</p>
+</section>
+<section id="ads" aria-labelledby="ads-title">
+<h2 id="ads-title">激励广告和隐私选择</h2>
+<p><strong>是否观看由你决定。</strong> 在 Google Play 测试版 1.7.9（10711）和 Ad Test 测试版中，你可以在续玩卡面板、单人挑战失败结算页或无尽远航补给界面选择观看 Google AdMob 激励广告。不看广告也能继续正常游玩。</p>
+<p><strong>独立广告测试包。</strong> One More Meow · Ad Test（<code>com.chistudio.onemoremeow.adtest</code>）使用 Google 测试广告单元，不接入 Google Play 游戏登录或排行榜。它的存档和奖励独立保存在本机，请在对应应用中清除。测试广告仍需联网，以下隐私检查和广告 SDK 的数据处理说明同样适用。</p>
+<p><strong>启动时的隐私检查。</strong> 游戏启动时会通过 Google 用户消息平台（UMP）联网更新隐私选择状态。即使没有观看广告，Google 也可能在这一步处理 IP 地址、应用和设备信息及已有的隐私选择，用于判断是否需要显示隐私提示或提供设置入口。</p>
+<p><strong>点击观看后。</strong> 如需你作出选择，游戏会先显示 Google 提供的隐私表单。只有在你主动请求观看且 UMP 允许请求广告时，游戏才会请求广告。广告加载期间就可能传输数据，即使你随后退出或未能播放。游戏只请求<a href="https://support.google.com/admob/answer/7676680?hl=zh-CN">非个性化广告</a>。这类广告可依据当前内容和大致位置展示，仍可能使用本机存储和标识符来限制展示次数、汇总统计和防范欺诈。</p>
+<p><strong>广告数据及用途。</strong> 为投放广告、衡量效果、分析性能和防范欺诈，<a href="https://developers.google.com/admob/android/privacy/play-data-disclosure?hl=zh-CN">Google 移动广告 SDK</a> 会自动收集和分享下列信息。具体范围取决于设备设置、服务配置和你的隐私选择。接收方包括 Google 及参与广告投放和衡量的合作伙伴。SDK 使用 TLS 加密传输数据。</p>
+<ul>
+<li>IP 地址及据此估算的大致位置。</li>
+<li>应用启动、点击、视频观看等互动记录。</li>
+<li>崩溃日志、启动耗时、卡顿和耗电等诊断信息。</li>
+<li>可用的 Android 广告 ID、应用组 ID，以及适用时与设备上已登录账号相关的其他标识符。</li>
+</ul>
+<p><strong>奖励和存档。</strong> 收到广告服务的奖励确认后，游戏在本机发放 10 张续玩卡或 1 件所选远航道具，并在本机保存领取时间或补给记录，以执行奖励上限。清除存档会删除本机奖励记录。游戏不会将你的 Play 游戏玩家 ID、昵称或存档作为广告请求参数发送给广告服务。</p>
+<p><strong>更改隐私选择。</strong> 当 Google 要求提供入口时，可从游戏的「设置 → 广告隐私」查看、更改或撤回相关选择。各地可用选项可能不同。你也可以通过 Android 系统设置重置或删除广告 ID。清除本机存档不会删除 Google 或广告合作伙伴已保管的数据。有关隐私请求，请<a href="#contact">联系我们</a>。</p>
+<p>Google 对其独立处理的数据适用自己的保存和删除规则。请查阅<a href="https://policies.google.com/privacy?hl=zh-CN">Google 隐私权政策</a>、<a href="https://policies.google.com/technologies/partner-sites?hl=zh-CN">合作应用中的数据使用方式</a>及<a href="https://policies.google.com/technologies/retention?hl=zh-CN">Google 的数据保留说明</a>。</p>
+</section>
 <section id="online" aria-labelledby="online-title">
 <div class="planned"><span>计划中</span></div>
-<h2 id="online-title">联网游戏、排行榜与自选国旗</h2>
-<p><strong>登录与排行榜。</strong> 如提供联网玩法，我们计划保留本机游玩选项。使用 Google Play 游戏服务时，Google 可能向游戏提供你的玩家 ID 和显示名称。参加「无尽远航」排行榜时，游戏可能向 chi studio 的服务器及 Google Play 游戏服务提交玩家标识和成绩，用于核对身份、记录成绩和排名。其他玩家可能看到你的昵称、分数和名次，请避免使用真实姓名或联系方式。</p>
+<h2 id="online-title">联网对战、排行榜与自选国旗</h2>
+<p>以下功能计划使用 chi studio 的独立服务。下述安排不适用于 1.7.9 测试版中的 Google 排行榜。</p>
 <p><strong>自选国旗。</strong> 你可以选择在昵称后显示一面旗帜，也可以不选、更换或移除。为在排行榜展示所选图案，我们可能保存与你的玩家编号关联的旗帜代码。旗帜由你手动选择，不根据 GPS 或 IP 地址自动设置，也不用于核实国籍、居住地或实际位置。</p>
 <p><strong>对战、发奖与防作弊。</strong> 联网对战时，对手可能看到你的昵称、操作和对局结果。为同步对局、核验成绩及避免重复发奖，服务器可能处理对局编号、操作记录、奖励流水及 Google Play Integrity 的完整性检测结果。我们计划使用 HTTPS 等加密连接传输这些资料。</p>
 <p><strong>保留与管理。</strong> 我们计划在提供对应功能期间保留所需的玩家编号、昵称和有效榜单记录，直到记录被替换、功能终止或按申请删除。移除旗帜后，榜单将停止展示该图案。对局核验和奖励记录仅在结算、核对、防作弊及争议处理所需期间保留。向 chi studio <a href="#contact">申请删除</a>时，可以指定希望删除的项目。</p>
-<p><strong>Google 保存的数据。</strong> 如曾使用 Play 游戏服务，可以在<a href="https://play.google.com/games/profile">Play 游戏玩家资料</a>中选择 One More Meow，按照 <a href="https://support.google.com/googleplay/answer/9130646?hl=zh-Hans">Google 的删除说明</a>管理该游戏的数据。删除 Google 保存的记录与删除开发者保管的记录是两项独立操作。</p>
-</section>
-<section id="ads" aria-labelledby="ads-title">
-<div class="planned"><span>计划中</span></div>
-<h2 id="ads-title">激励广告和隐私选择</h2>
-<p>如提供激励广告，你可自行决定是否观看。广告服务可能在播放前初始化或预加载广告，因此即使未观看，仍可能发生数据传输。</p>
-<p><strong>涉及的资料。</strong> 根据广告设置和你的选择，Google AdMob 及广告同意界面列出的合作伙伴可能使用本地存储，收集和分享 IP 地址及据此估算的大致位置、广告 ID、应用组 ID 等标识符、应用启动、点击与视频观看记录，以及崩溃日志、加载时间等诊断信息。</p>
-<p><strong>使用目的。</strong> 广告服务会在适用范围内使用这些资料来展示广告、衡量效果、分析应用及广告运行情况和防范欺诈。应用组 ID 用于分析和防欺诈等用途。只有在适用规则允许并取得必要同意后才会提供个性化广告。</p>
-<p><strong>管理选择。</strong> 在提供同意选项的地区，你可以在提示中接受或拒绝相关用途，并通过游戏内的隐私选项更改决定或撤回同意。你也可以在 Android 的隐私设置中重置或删除广告 ID。拒绝个性化广告后，展示非个性化广告仍可能需要处理部分数据。</p>
-<p>在适用的美国州，我们计划在隐私选项中提供入口，让你拒绝将个人信息出售或分享给他人用于定向广告。</p>
-<p>Google 对其独立处理的数据适用自己的保存和删除规则。请查阅<a href="https://policies.google.com/privacy?hl=zh-CN">Google 隐私权政策</a>、<a href="https://policies.google.com/technologies/partner-sites?hl=zh-CN">合作应用中的数据使用方式</a>及<a href="https://policies.google.com/technologies/retention?hl=zh-CN">Google 的数据保留说明</a>。</p>
 </section>
 <section id="children" aria-labelledby="children-title">
 <h2 id="children-title">儿童与监护人</h2>
+<p>本游戏面向 13 岁及以上玩家。未成年玩家请与家长或监护人一起查看隐私选项。</p>
 <p>家长或监护人可以通过<a href="#contact">隐私联系邮箱</a>询问、更正或申请删除孩子向我们提供的信息。请先说明需要处理的事项，不要主动发送孩子的身份证件、照片或其他无关资料。</p>
-<div class="planned"><span>计划中</span></div>
-<p>如联网版同时面向儿童和成人，我们计划在需要时以中立方式确认年龄段，并在适用时征得监护人同意。对儿童和年龄不明的用户，我们计划不传输 Android 广告 ID，不展示个性化广告，并仅使用符合 Google Play 家庭政策的广告服务。</p>
 </section>
 <section id="website" aria-labelledby="website-title">
 <h2 id="website-title">网站访问与政策更新</h2>
 <p>本网站由 GitHub Pages 托管，没有广告或统计分析脚本。GitHub 会出于安全目的记录访问者的 IP 地址。详情见<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隐私声明</a>。外部网站按各自的隐私政策处理访问数据。</p>
-<p>我们会在启用联网或广告功能前，根据实际使用的服务、数据处理方式、保留期限和用户选择更新本政策，并在本页标明更新日期。</p>
+<p>当使用的服务、信息处理方式、保存期限或你的选择发生变化时，我们会更新本政策，并在本页标明更新日期。</p>
 </section>
 <div class="more"><a href="index-zh.html">← 返回游戏介绍</a><a href="#top">返回顶部 ↑</a></div>
 </article>
