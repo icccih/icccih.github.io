@@ -1,28 +1,146 @@
 <!doctype html>
 <html lang="ja"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'sha256-S5AiF2CzkDptFABemmmlqBrcDX3jTjeiCDFPT+j3lsY='; img-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
-<meta name="description" content="Android 版「もう一匹、乗れる？」1.7.8 はオフラインで遊べます。アカウントは不要です。このバージョンは広告・アクセス解析 SDK を使用せず、プレイ記録を開発者のサーバーに送信しません。共有やメールでのお問い合わせは任意です。">
+<meta name="description" content="「もう一匹、乗れる？」のセーブデータ、共有、個人情報の取り扱い、および chi studio へのデータ削除依頼についてご案内します。">
 <title>プライバシーポリシー · もう一匹、乗れる？ · One More Meow · chi studio</title><link rel="stylesheet" href="style.css">
 <link rel="icon" href="captain.png" type="image/png">
+<link rel="alternate" hreflang="en" href="privacy.html">
+<link rel="alternate" hreflang="zh-Hans" href="privacy-zh.html">
+<link rel="alternate" hreflang="ja" href="privacy-ja.html">
+<link rel="alternate" hreflang="ko" href="privacy-ko.html">
+<style>
+.paper{line-height:1.68}
+.paper main{grid-template-columns:minmax(205px,253px) minmax(0,755px);gap:7%;padding:42px 0 55px}
+article h1{font-size:clamp(34px,4vw,50px);margin:9px 0 10px;line-height:1.2}
+article .meta{font-size:14px;margin:0;display:flex;align-items:center;gap:3px 13px;flex-wrap:wrap}
+.meta .package{font-size:13px;color:#486075}
+article .intro{margin:20px 0 27px;background:#def5fa;padding:17px 21px;font-size:16px;line-height:1.65}
+article section{scroll-margin-top:20px}
+article p,article li{overflow-wrap:anywhere}
+article strong{color:var(--ink);font-weight:720}
+article :lang(ja),article :lang(zh-Hans){line-break:strict}
+article:lang(ja) p,article:lang(zh-Hans) p,article:lang(ja) li,article:lang(zh-Hans) li{line-height:1.8}
+article :is(h1,h2):not(:lang(en)){letter-spacing:-.015em}
+article a{font-weight:590}
+aside{top:24px;max-height:calc(100vh - 48px);overflow:auto}
+aside ol{padding-top:13px}
+aside li:first-child a{color:#075e81}
+aside li:last-child{border-bottom:1px solid #d6dee1}
+aside a{line-height:1.45;padding:12px 0;align-items:baseline}
+aside a:hover{color:#00577c;text-decoration:underline}
+aside a:focus-visible{outline-offset:-2px}
+aside a:before{line-height:1.5}
+#contact{background:#fffefa;border:1px solid #d7dfdc;box-shadow:0 4px 0 #edeade;border-radius:19px;padding:clamp(19px,3vw,30px);scroll-margin-top:12px}
+#contact:target{border-color:#b17a13;box-shadow:0 4px 0 #ffda81}
+#contact + section{padding-top:35px}
+#contact h2{text-wrap:balance}
+.planned,.request-tag{display:flex;align-items:center;gap:8px;color:#0b617e;font:750 13px/1.45 system-ui,sans-serif;letter-spacing:.015em;margin-bottom:9px}
+.planned span{border-radius:6px;padding:3px 9px;color:#075778;background:#dff3f7}
+.request-tag{justify-content:space-between;flex-wrap:wrap;margin-bottom:11px}
+.request-tag strong{color:#0b617e;letter-spacing:.04em}
+.request-tag nav{display:flex;gap:3px 11px;align-items:center;flex-wrap:wrap;font:600 13px/1.3 system-ui,sans-serif}
+.request-tag nav a{padding:4px 0;white-space:nowrap;text-decoration:underline;text-underline-offset:3px}
+#contact:not(:target) .request-tag nav{display:none}
+.mail{display:flex;align-items:center;gap:13px 19px;margin:21px 0 23px;flex-wrap:wrap}
+.mail .btn{font-size:16px;display:inline-flex;align-items:center;gap:9px;font-weight:750;line-height:1.4;padding:10px 16px;min-height:45px;margin-bottom:2px}
+.mail .btn svg{flex:none}
+.mail .address{font-size:16px;font-weight:670;overflow-wrap:anywhere}
+.steps{counter-reset:step;padding:0 0 19px;margin:0;list-style:none;border-bottom:1px solid #dce5e6}
+.steps li{display:block;position:relative;padding-left:37px;counter-increment:step;margin-top:13px;color:#28435a}
+.steps li:before{content:counter(step);position:absolute;left:0;top:1px;display:grid;place-items:center;line-height:1;width:26px;height:26px;background:#e4f3f8;color:#084e68;font-size:14px;font-weight:800;border-radius:50%}
+.more{margin-top:23px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+article .more a{font-size:15px;font-weight:700}
+@media(max-width:900px){.paper main{display:flex;flex-direction:column;padding:25px 0 36px;gap:0}.paper article{order:-1;width:100%;display:contents}.paper aside{order:0;width:100%;max-height:none;margin:0 0 20px;background:none;overflow:visible}.paper .lead{order:-1;width:100%}.paper article section{width:100%}.paper aside ol{gap:7px 18px;padding:0}.paper aside li{border:0}.paper aside a{min-height:29px}.paper aside li:first-child a{font-weight:800}article .intro{margin:17px 0}.more{width:100%}article .meta{line-height:1.45}}
+@media(max-width:610px){.paper main{padding:18px 0 34px}article .intro{padding:14px 16px;font-size:15px}article h1{margin:7px 0 8px}article .meta{font-size:13px}article .meta .package{font-size:12px}article .label{font-size:12px;letter-spacing:.06em}.paper aside ol{gap:3px 13px}.paper aside a{font-size:13px}.paper aside{margin-bottom:13px}.steps li{padding-left:30px}.steps li:before{width:22px;height:22px;top:3px;font-size:13px}.mail{align-items:flex-start;flex-direction:column;margin:17px 0 20px;gap:12px}.mail .btn{font-size:15px;padding:9px 13px}.mail .address{font-size:15px}#contact{border-radius:15px;padding:17px}#contact h2{font-size:21px}#contact + section{padding-top:27px}.request-tag{margin-bottom:8px}.request-tag nav{gap:3px 10px}.request-tag nav a{min-height:29px}article p,article li{text-wrap:pretty}}
+@media print{.paper main{display:block;max-width:none;width:100%;padding:0}.paper article{display:block}.paper{font-size:11pt}.mail .btn,.more,.request-tag nav,.paper aside{display:none}#contact,#contact:target{box-shadow:none;border:0;border-radius:0;padding:10px 0}article .intro{padding:0;background:none}article section{padding:12px 0}h2,.request-tag,.planned{break-after:avoid}li{break-inside:avoid}}
+</style>
 </head>
-<body class="paper">
+<body id="top" class="paper">
 <header><div class="wrap"><a class="brand" href="index-ja.html"><img alt="" src="captain.png" width="44" height="44">One More Meow</a>
 <nav class="langs" aria-label="言語"><a lang="en" hreflang="en" href="privacy.html">English</a><a lang="zh-Hans" hreflang="zh-Hans" href="privacy-zh.html">简体中文</a><span aria-current="page">日本語</span><a lang="ko" hreflang="ko" href="privacy-ko.html">한국어</a></nav></div></header>
-<main><aside><nav aria-label="目次"><h2>目次</h2><ol><li><a href="#device">端末とセーブデータ</a></li><li><a href="#sharing">結果の共有</a></li><li><a href="#delete">セーブデータの削除</a></li><li><a href="#ads">広告とオンライン機能</a></li><li><a href="#website">このサイト</a></li><li><a href="#contact">お問い合わせと情報の管理</a></li></ol></nav></aside>
-<article><div class="label">もう一匹、乗れる？ · Android 1.7.8</div>
-<h1>プライバシーポリシー</h1>
-<p class="meta">chi studio · 更新日 2026 年 12 月 31 日</p><p class="meta">com.chistudio.onemoremeow</p>
-<p class="intro">Android 版「もう一匹、乗れる？」1.7.8 はオフラインで遊べます。アカウントは不要です。このバージョンは広告・アクセス解析 SDK を使用せず、プレイ記録を開発者のサーバーに送信しません。共有やメールでのお問い合わせは任意です。</p>
-<section id="device"><h2>端末とセーブデータ</h2><p>スコア、設定、猫の図鑑、アイテム、対戦・救助の履歴はアプリ専用の領域に保存されます。プレイ記録とリプレイや返信の照合には端末で生成したランダムな識別子を使用します。広告 ID とは別のものです。進行状況は端末の鍵で暗号化されます。Android の自動バックアップは無効です。</p></section>
-<section id="sharing"><h2>結果の共有</h2><p>共有を選ぶと、Android は選択したアプリにスコア画像やテキストを渡します。救助コードには出題日、猫、操作、ランダムなプレイヤー識別子が含まれることがあります。コードを受け取った人はその中のゲーム情報を読み取れます。共有先のアプリには独自のプライバシーポリシーが適用されます。この機能で開発者にコピーが送られることはありません。</p></section>
-<section id="delete"><h2>セーブデータの削除</h2><p>進行状況を消すにはゲーム内の「設定 → プライバシー → データ消去」を選びます。端末のアプリデータをすべて消すには、Android の設定からゲームのストレージを消去するか、アンインストールしてください。クラウドからの復元はできません。共有の取り消しや、受信者が保存したコピーの削除はできません。</p><p>端末の記録は消去またはアンインストールまで保存されます。作成から 24 時間を過ぎた一時的なスコア画像は、次回の起動時または共有の準備時に削除されます。開発者が管理するアカウントは作成されません。</p></section>
-<section id="ads"><h2>広告とオンライン機能</h2><p>1.7.8 では広告のリクエスト、Google Play ゲームへのログイン、スコアの送信は行いません。以下は今後のオンライン版の予定です。</p><p>リワード広告を導入する場合、Google AdMob と同意画面に記載の広告パートナーは、ローカルストレージ、IP アドレス（おおよその地域の推定）、広告・アプリ識別子、診断情報、広告の操作履歴を利用することがあります。目的は広告の配信と測定、不正防止、および同意が必要な場合に同意を得たうえで行う広告のパーソナライズです。同意画面で拒否の方法とプライバシー設定から選択を変更する方法を説明します。Android の設定で広告 ID をリセットまたは削除することもできます。</p><p>オンライン版では、ランキング、報酬付与、不正防止のために Play ゲームのプレイヤー識別子、スコア、報酬履歴、整合性チェックの結果を処理する場合があります。機能の提供前に、実際のサービス、保存期間、管理方法に合わせて本方針を更新します。<a href="https://policies.google.com/privacy?hl=ja">Google プライバシー ポリシー</a>と<a href="https://policies.google.com/technologies/partner-sites?hl=ja">パートナーアプリのデータを Google が使用する仕組み</a>をご覧ください。</p></section>
-<section id="website"><h2>このサイト</h2><p>このサイトは広告やアクセス解析のスクリプトを使用しません。サイトをホストする GitHub Pages はセキュリティのため訪問者の IP アドレスを記録します。リンク先では各サイトのポリシーが適用されます。詳しくは<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub プライバシー声明</a>をご覧ください。</p></section>
-<section id="contact"><h2>お問い合わせと情報の管理</h2><p>「もう一匹、乗れる？」（One More Meow）の開発者は <b>chi studio</b> です。お問い合わせや、当方に提供した情報の開示・訂正・削除のご依頼は <a href="mailto:378447187@qq.com">378447187@qq.com</a> にお送りください。必要な情報だけを記入し、パスワード、広告 ID、認証情報は送らないでください。</p><p>ご連絡いただいた場合、開発者とメールサービス提供者は、返信のためメールアドレス、本文、添付ファイルを処理します。やり取りは、ご依頼への対応、紛争解決、法的義務の履行に必要な期間のみ保管します。開発者は端末のセーブデータを取得できません。</p></section>
 
-<a class="back" href="index-ja.html">← ゲーム紹介に戻る</a></article></main>
-<footer><div class="wrap"><span>© 2026 chi studio · One More Meow</span><nav>
-<a href="privacy-ja.html">プライバシーポリシー</a> <a href="privacy-ja.html#delete">セーブデータの削除</a> <a href="privacy-ja.html#contact">お問い合わせ</a></nav></div></footer>
-</body></html>
+<main>
+<aside><nav aria-label="目次"><h2>目次</h2><ol>
+<li><a href="#contact">データの削除依頼</a></li>
+<li><a href="#delete">セーブデータの削除</a></li>
+<li><a href="#device">端末内の情報と保護</a></li>
+<li><a href="#sharing">結果の共有</a></li>
+<li><a href="#online">ランキングと国旗</a></li>
+<li><a href="#ads">広告と設定</a></li>
+<li><a href="#children">お子様と保護者の方へ</a></li>
+<li><a href="#website">サイトと方針の更新</a></li>
+</ol></nav></aside>
+<article>
+<div class="lead">
+<div class="label">もう一匹、乗れる？ · Android 1.7.8</div>
+<h1>プライバシーポリシー</h1>
+<p class="meta"><span>chi studio · 最終更新日 2026年12月31日</span><span class="package">com.chistudio.onemoremeow</span></p>
+<p class="intro">Android 版「もう一匹、乗れる？」1.7.8 は、ゲームアカウントを作らずにオフラインで遊べます。広告・アクセス解析用の SDK は使用していません。Google Play ゲームへのログインや、開発者のサーバーへのスコア・対戦記録の送信も行いません。「提供予定」と記した機能は、このバージョンではご利用いただけません。</p>
+</div>
+<section id="contact" aria-labelledby="contact-title">
+<div class="request-tag"><strong>プライバシーとデータ削除</strong><nav aria-label="言語"><a hreflang="en" lang="en" href="privacy.html#contact">English</a><a hreflang="zh-Hans" lang="zh-Hans" href="privacy-zh.html#contact">简体中文</a><a hreflang="ko" lang="ko" href="privacy-ko.html#contact">한국어</a></nav></div>
+<h2 id="contact-title">One More Meow のデータ削除を依頼する</h2>
+<p>「もう一匹、乗れる？」（One More Meow）のプライバシーに関する窓口は、開発者の <strong>chi studio</strong> です。Google アカウントを削除したり、ゲームを再インストールしたりせずに、当方が保有する特定のデータの削除を依頼できます。</p>
+<div class="mail"><a class="btn" href="mailto:378447187@qq.com?subject=One%20More%20Meow%20%E3%83%87%E3%83%BC%E3%82%BF%E5%89%8A%E9%99%A4%E4%BE%9D%E9%A0%BC&amp;body=%E5%89%8A%E9%99%A4%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%99%E3%82%8B%E3%83%87%E3%83%BC%E3%82%BF%EF%BC%9A%0D%0A%0D%0A%E8%A8%98%E9%8C%B2%E3%82%92%E7%89%B9%E5%AE%9A%E3%81%99%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AE%E6%83%85%E5%A0%B1%EF%BC%88%E4%BB%A5%E5%89%8D%E3%81%AE%E3%83%A1%E3%83%BC%E3%83%AB%E3%81%AE%E9%80%81%E4%BF%A1%E6%97%A5%E3%81%AA%E3%81%A9%EF%BC%89%EF%BC%9A%0D%0A"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m4 6 8 6 8-6"/></svg>メールで削除を依頼する</a><a class="address" href="mailto:378447187@qq.com">378447187@qq.com</a></div>
+<ol class="steps">
+<li><strong>削除する項目を選びます。</strong> 現在、サポート宛てに送信したメールや添付ファイル、関連するやり取りの削除を依頼できます。端末に保存した進行状況は、<a href="#delete">セーブデータの削除手順</a>に沿ってご自身で消去してください。</li>
+<li><strong>メールを送ります。</strong> できるだけ以前のお問い合わせと同じメールアドレスを使い、削除したい内容と、お問い合わせのおおよその日付をお知らせください。今後オンライン機能を利用した場合は、表示名、国旗、ランキングのスコアなど、対象の記録を指定できます。ゲーム内にプレイヤー番号が表示されていれば、併せてお知らせください。</li>
+<li><strong>ご本人の依頼であることを確認します。</strong> 確認に必要な最小限の情報をお尋ねすることがあります。パスワード、認証コード、広告 ID、本人確認書類、ログイン情報は送らないでください。</li>
+</ol>
+<p><strong>対応期間と結果。</strong> ご依頼を受けた後、確認方法と完了予定時期をお伝えします。適用される法令上の期限を守り、処理結果をご連絡します。記録の一部を残す必要がある場合は、対象、理由、保存期間またはその決め方をご説明します。</p>
+<p><strong>保存する情報。</strong> 当方とメールサービス提供者は、ご依頼への対応のためにメールアドレス、本文、添付ファイルを取り扱います。対応が完了し、不要になった情報は削除します。紛争の解決、不正の防止、法令上の義務の履行に必要な記録に限り、その必要がなくなるまで、または法定の期間が満了するまで保管します。情報の開示・訂正のご依頼やプライバシーに関するご相談も、同じ窓口で受け付けます。</p>
+</section>
+<section id="delete" aria-labelledby="delete-title">
+<h2 id="delete-title">端末のセーブデータを削除する</h2>
+<p><strong>ゲームの進行状況を消す場合</strong>　ゲーム内で「設定 → プライバシー → データ消去」を選びます。1.7.8 にはクラウドバックアップがないため、消去した進行状況をクラウドから復元することはできません。</p>
+<p><strong>端末内のアプリデータをすべて消す場合</strong>　Android の設定でこのゲームを選び、ストレージを消去するか、アプリをアンインストールしてください。開発者は端末内のセーブデータを遠隔で読み取ったり、削除したりすることはできません。</p>
+<p>端末の記録は、消去またはアンインストールするまで残ります。作成から 24 時間を過ぎた一時的なスコア画像は、次回の起動時または共有の準備時に削除されます。端末のデータを消去しても、すでに共有した内容を取り消したり、相手が保存したコピーを削除したりすることはできません。</p>
+</section>
+<section id="device" aria-labelledby="device-title">
+<h2 id="device-title">端末に保存する情報と保護の仕組み</h2>
+<p>ゲームの続きから遊べるように、スコア、設定、猫の図鑑、アイテム、対戦・救助の履歴をアプリ専用の領域に保存します。プレイ記録とリプレイや返信の照合には、端末で生成したランダムな識別子を使います。広告 ID とは別のものです。進行状況は端末の鍵で暗号化し、Android の自動バックアップは無効にしています。</p>
+</section>
+<section id="sharing" aria-labelledby="sharing-title">
+<h2 id="sharing-title">プレイ結果と救助コードの共有</h2>
+<p>共有を選んだときに、Android がスコア画像やテキストを指定したアプリに渡します。救助コードには出題日、猫、操作、ランダムなプレイヤー識別子が含まれることがあります。コードを受け取った人はその中のゲーム情報を読み取れるため、共有相手をよくご確認ください。共有先にはそのアプリのプライバシーポリシーが適用されます。この機能で chi studio にコピーが送られることはありません。</p>
+</section>
+<section id="online" aria-labelledby="online-title">
+<div class="planned"><span>提供予定</span></div>
+<h2 id="online-title">オンライン対戦、ランキングと国旗</h2>
+<p><strong>ログインとランキング。</strong> オンライン機能を導入した後も、端末だけで遊べるようにする予定です。Google Play ゲームサービスを利用すると、Google からゲームにプレイヤー ID と表示名が提供されることがあります。「エンドレス航海」のランキングに参加した場合、本人確認、スコアの記録、順位の計算のため、プレイヤー識別子とスコアを chi studio のサーバーと Google Play ゲームサービスに送ることがあります。表示名、スコア、順位はほかのプレイヤーに表示されることがあります。表示名には本名や連絡先を使わないでください。</p>
+<p><strong>国旗の表示は任意です。</strong> 表示名の横に付ける国旗を選べます。選ばずに参加することも、後から変更したり外したりすることもできます。表示のため、選んだ国旗のコードをプレイヤー番号に関連付けて保存することがあります。GPS や IP アドレスで自動的に国旗を設定することはなく、選択した国旗で国籍、居住地、現在地を確認することもありません。</p>
+<p><strong>対戦、報酬、不正防止。</strong> 対戦相手に表示名、操作、対戦結果が見えることがあります。対戦の同期、スコアの検証、報酬の重複付与防止のため、サーバーで対戦番号、操作履歴、報酬の記録、Google Play Integrity の判定結果を処理することがあります。通信には HTTPS などの暗号化方式を使用する予定です。</p>
+<p><strong>保存期間と管理。</strong> プレイヤー番号、表示名、有効なランキング記録は、各機能の提供に必要な範囲で、記録の更新、機能の終了、または依頼に基づく削除まで保存する予定です。国旗を外すとランキングに表示されなくなります。対戦の検証記録や報酬の記録は、結果の確定、報酬の確認、不正防止、紛争の解決に必要な期間に限り保管します。対象を指定して <a href="#contact">chi studio に削除を依頼</a>できます。</p>
+<p><strong>Google が保有するデータ。</strong> Play ゲームをご利用の場合は、<a href="https://play.google.com/games/profile">Play ゲームのプロフィール</a>で One More Meow を選び、<a href="https://support.google.com/googleplay/answer/9130646?hl=ja">Google の削除手順</a>をご確認ください。Google と chi studio がそれぞれ保有する記録の削除には、別々の手続きが必要です。</p>
+</section>
+<section id="ads" aria-labelledby="ads-title">
+<div class="planned"><span>提供予定</span></div>
+<h2 id="ads-title">リワード広告とプライバシー設定</h2>
+<p>リワード広告を導入した場合、視聴するかどうかはご自身で選べます。再生前に広告サービスが起動したり広告を読み込んだりすると、視聴しなくても一部のデータが送信されることがあります。</p>
+<p><strong>対象となる情報。</strong> 設定や選択に応じて、Google AdMob と同意画面に記載の広告パートナーが端末の保存領域を使用し、IP アドレスとそこから推定されるおおよその位置、広告 ID やアプリセット ID などの識別子、アプリの起動、タップ、動画の視聴履歴、クラッシュログ、読み込み時間などの診断情報を収集・共有することがあります。</p>
+<p><strong>利用目的。</strong> 広告の配信と効果測定、アプリや広告の動作分析、不正防止のために、目的に応じた情報を利用します。アプリセット ID は分析や不正防止などに使用します。広告のパーソナライズは、認められる場合に限り、必要な同意を得たうえで行います。</p>
+<p><strong>選択と変更。</strong> 同意画面が表示される地域では、該当する利用目的に同意するかどうかを選び、後からゲーム内のプライバシー設定で変更または撤回できます。Android のプライバシー設定で広告 ID をリセットまたは削除することもできます。パーソナライズされていない広告でも、一部のデータを処理することがあります。</p>
+<p>米国でこうした権利が認められている州では、ターゲティング広告を目的とする個人情報の販売や共有を拒否できるよう、プライバシー設定に選択肢を設ける予定です。</p>
+<p>Google が独自に管理する情報には、Google の保存・削除に関する方針が適用されます。<a href="https://policies.google.com/privacy?hl=ja">Google プライバシー ポリシー</a>、<a href="https://policies.google.com/technologies/partner-sites?hl=ja">パートナーアプリでの情報の利用</a>、<a href="https://policies.google.com/technologies/retention?hl=ja">Google のデータ保持期間</a>をご覧ください。</p>
+</section>
+<section id="children" aria-labelledby="children-title">
+<h2 id="children-title">お子様と保護者の方へ</h2>
+<p>保護者の方は、お子様が当方に提供した情報について、<a href="#contact">窓口</a>へお問い合わせのうえ、訂正や削除を依頼できます。まずはご用件だけをお伝えください。お子様の本人確認書類や写真、無関係な個人情報は送らないでください。</p>
+<div class="planned"><span>提供予定</span></div>
+<p>オンライン版をお子様と大人の両方に提供する場合、必要に応じて、特定の回答に誘導しない方法で年齢層を確認し、必要な場合には保護者の同意を得る予定です。お子様や年齢が不明な方については、Android 広告 ID を送信せず、パーソナライズド広告を表示しない方針です。Google Play のファミリー向けポリシーに適合する広告サービスのみを使用する予定です。</p>
+</section>
+<section id="website" aria-labelledby="website-title">
+<h2 id="website-title">このサイトとポリシーの更新</h2>
+<p>このサイトは GitHub Pages で公開しており、広告やアクセス解析のスクリプトを使用していません。GitHub はセキュリティのために訪問者の IP アドレスを記録します。詳しくは <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub プライバシー声明</a>をご覧ください。リンク先では各サイトのポリシーが適用されます。</p>
+<p>広告やオンライン機能を提供する前に、実際に利用するサービス、情報の取り扱い、保存期間、選択できる設定に合わせてこのポリシーを更新します。最終更新日はページ上部に表示します。</p>
+</section>
+<div class="more"><a href="index-ja.html">← ゲーム紹介に戻る</a><a href="#top">ページ上部へ ↑</a></div>
+</article>
+</main>
+<footer><div class="wrap"><span>© 2026 chi studio · One More Meow</span>
+<nav><a href="privacy-ja.html">プライバシーポリシー</a><a href="#delete">セーブデータの削除</a><a href="#contact">データの削除依頼</a></nav>
+</div></footer>
+</body>
+</html>
